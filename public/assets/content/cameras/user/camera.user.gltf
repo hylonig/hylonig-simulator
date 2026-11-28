@@ -1,0 +1,60 @@
+{
+    "asset" : {
+        "copyright" : "Hylon Interactive Group LLC. All Rights Reserved.",
+        "generator" : "Khronos glTF Blender I/O v1.8.19",
+        "version" : "2.0"
+    },
+    "scene" : 0,
+    "scenes" : [
+        {
+            "extras" : {
+                "svg_export" : {}
+            },
+            "name" : "scene.object",
+            "nodes" : [
+                1
+            ]
+        }
+    ],
+    "nodes" : [
+        {
+            "camera" : 0,
+            "name" : "camera.user_Orientation",
+            "rotation" : [
+                -0.7071067690849304,
+                0,
+                0,
+                0.7071067690849304
+            ]
+        },
+        {
+            "children" : [
+                0
+            ],
+            "name" : "camera.user",
+            "rotation" : [
+                0.3826834559440613,
+                0,
+                0,
+                0.9238795042037964
+            ],
+            "translation" : [
+                0,
+                12,
+                12
+            ]
+        }
+    ],
+    "cameras" : [
+        {
+            "name" : "camera.user",
+            "perspective" : {
+                "aspectRatio" : 1.7777777777777777,
+                "yfov" : 0.35106064175818236,
+                "zfar" : 1000,
+                "znear" : 0.10000000149011612
+            },
+            "type" : "perspective"
+        }
+    ]
+}

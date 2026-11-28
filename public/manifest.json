@@ -1,0 +1,43 @@
+{
+    "id": "/",
+    "name": "HylonIG Simulator",
+    "short_name": "HylonIG Simulator",
+    "start_url": "/",
+    "display": "fullscreen",
+    "background_color": "#080807",
+    "theme_color": "#080807",
+    "description": "Pure javascript simulator",
+    "display_override": ["window-controls-overlay"],
+    "file_handlers": [
+        {
+            "action": "/",
+            "accept": {
+                "image/png": [
+                    ".png"
+                ]
+            }
+        }
+    ],    
+    "screenshots": [
+        {
+            "src": "resource/png/screenshots/screenshot320x320.png",
+            "sizes": "320x320",
+            "type": "image/png",
+            "form_factor": "narrow",
+            "label": "HylonIG Simulator"
+        },
+        {
+            "src": "resource/png/screenshots/screenshot320x320.png",
+            "sizes": "320x320",
+            "type": "image/png",
+            "form_factor": "wide",
+            "label": "HylonIG Simulator"
+        }
+    ],
+    "icons": [
+        {
+            "src": "resource/png/icons/icon512x512.png",
+            "sizes": "512x512"
+        }
+    ]
+}
